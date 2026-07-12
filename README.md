@@ -1,5 +1,5 @@
 # Object-Detection-in-Video-Surveillance-System
-This project utilizes deep learning techniques, specifically the YOLO v3 algorithm and convolutional neural networks (CNNs), to perform real-time object detection in video surveillance systems. The implementation includes various functionalities encapsulated within the detector.py file, which is responsible for key tasks such as object detection, non-maxima suppression, and bounding box generation.
+This project utilizes deep learning techniques, specifically the YOLO v5 algorithm and convolutional neural networks (CNNs), to perform real-time object detection in video surveillance systems. The implementation includes various functionalities encapsulated within the detector.py file, which is responsible for key tasks such as object detection, non-maxima suppression, and bounding box generation.
 
 In addition to the core detection functionality, a graphical user interface (GUI) has been developed using Tkinter, implemented in the main2.py file. This GUI provides a user-friendly interface for real-time object detection, classification, and tracking within video streams. The GUI offers intuitive controls and visualization tools to enhance the user experience.
 
